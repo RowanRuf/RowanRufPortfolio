@@ -376,7 +376,7 @@ footer a:hover {
     margin: 0 auto;
 }
 
-/* Projects page: same simple layout, with modest spacing improvements */
+/* Projects page */
 body.projects-page { text-align: center; }
 
 .projects-header {
@@ -450,8 +450,7 @@ body.projects-page { text-align: center; }
 }
 
 .projects-page .video-thumbnails a {
-    display: block;
-    width: min(220px, 44%);
+    width: 100%;
 }
 
 .projects-page .video-thumbnails img {
@@ -493,7 +492,7 @@ body.projects-page { text-align: center; }
     }
 }
 
-/* Projects page refinements: keep the original simple, vertical project layout. */
+/* Projects page refinements */
 .projects-page .projects-header {
     padding: 76px 20px 24px;
 }
@@ -611,7 +610,7 @@ body.projects-page { text-align: center; }
 .projects-page .video-thumbnails {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
+    gap: 12px;
     width: min(1100px, 100%);
     margin: 0 auto;
 }
@@ -633,56 +632,25 @@ body.projects-page { text-align: center; }
     width: 100%;
     aspect-ratio: 16 / 9;
     height: auto;
-    margin: 0;
     object-fit: cover;
+    margin: 0;
     border-radius: 8px;
     background: #222;
-    transition: transform 0.3s ease-in-out;
-}
-
-.projects-page .video-card:hover img {
-    transform: scale(1.025);
 }
 
 .projects-page .video-card span {
+    display: block;
     font-weight: 600;
-}
-
-.projects-page .projects-footer > p {
-    width: auto;
-    margin: 26px auto 8px;
 }
 
 @media (max-width: 760px) {
     .projects-page .video-thumbnails {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
-    .projects-page .project-images img {
-        max-width: 46%;
-    }
 }
 
 @media (max-width: 480px) {
-    .projects-page .projects-header {
-        padding-top: 72px;
-    }
-
-    .projects-page .project-section-heading {
-        font-size: 27px;
-    }
-
-    .projects-page .project h3 {
-        font-size: 24px;
-    }
-
-    .projects-page .project-images img {
-        width: 100%;
-        max-width: 100%;
-        max-height: 260px;
-    }
-
     .projects-page .video-thumbnails {
-        gap: 12px;
+        grid-template-columns: 1fr;
     }
 }
