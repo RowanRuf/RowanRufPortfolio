@@ -1,22 +1,27 @@
+* { box-sizing: border-box; }
+
 body {
-    font-family: 'Montserrat', Arial, sans-serif; 
+    font-family: 'Montserrat', Arial, sans-serif;
     margin: 0;
     padding: 0;
     background-color: #333;
-    color: white; 
+    color: white;
     text-align: center;
 }
 
-/* Navigation Styles */
+a { color: inherit; }
+
+/* Navigation */
 nav {
-    position: fixed; 
-    top: 0; 
-    left: 0; 
-    width: 100%; 
-    z-index: 1000; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
     background-color: black;
-    padding: 0.8vw;
-    font-family: 'Montserrat', sans-serif; 
+    padding: 12px 16px;
+    font-family: 'Montserrat', sans-serif;
 }
 
 nav ul {
@@ -24,41 +29,48 @@ nav ul {
     padding: 0;
     display: flex;
     justify-content: center;
-    margin-left: 10vw;
-    margin-right: 10vw;
-    margin-bottom: 0;
-    margin-top: 0;
-
+    gap: clamp(14px, 2vw, 28px);
+    margin: 0;
 }
 
-nav ul li {
-    margin: 0 1vw;
-}
+nav ul li { margin: 0; }
 
 nav ul li a {
     color: white;
     text-decoration: none;
-    font-size: 2vw;
+    font-size: clamp(14px, 1.8vw, 20px);
     font-weight: bold;
-    letter-spacing: 2px;
-    transition: color 0.3s ease; 
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
 }
 
-nav ul li a:hover {
-    color: lightskyblue; 
-    text-decoration: none; 
-}
+nav ul li a:hover { color: lightskyblue; }
 
-/* Header Styles */
+/* Headings and text */
 header h1 {
     padding-top: 50px;
-    font-family: 'Poppins', sans-serif; 
+    font-family: 'Poppins', sans-serif;
     color: #1e5bbd;
     font-size: 36px;
     margin-top: 20px;
 }
 
-/* Profile Section */
+section h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    color: #1e5bbd;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    width: 70%;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+/* Profile */
 .profile {
     display: flex;
     flex-direction: column;
@@ -69,8 +81,8 @@ header h1 {
 .profile img {
     width: 150px;
     height: 150px;
-    border-radius: 50%; 
-    border: 4px solid #1e5bbd; 
+    border-radius: 50%;
+    border: 4px solid #1e5bbd;
 }
 
 .profile h2 {
@@ -79,21 +91,10 @@ header h1 {
     margin-top: 10px;
 }
 
-/* Section Heading Styling */
-section h2 {
-    font-family: 'Poppins', sans-serif;
-    font-size: 36px;
-    color: #1e5bbd; 
-    margin-bottom: 20px; 
-}
-
+/* Marquee */
 @keyframes marquee {
-    from {
-        transform: translateX(-10%);
-    }
-    to {
-        transform: translateX(-235%);
-    }
+    from { transform: translateX(-10%); }
+    to { transform: translateX(-235%); }
 }
 
 .marquee {
@@ -117,20 +118,12 @@ section h2 {
     padding-right: 5vw;
 }
 
-/* Section Paragraph Styling */
-section p {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 18px;
-    width: 70%; 
-    margin: 20px auto; 
-    line-height: 1.8; 
-}
-
+/* Skills */
 .skills-container {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 20px; 
+    gap: 20px;
     padding-bottom: 2rem;
 }
 
@@ -150,148 +143,162 @@ section p {
     transition: transform 0.3s ease, filter 0.3s ease;
 }
 
-/* Hover effect */
 .skill:hover {
-    transform: scale(1.2);
+    transform: scale(1.12);
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
 .skill:hover .skill-logo {
-    transform: rotate(15deg);
-    filter: brightness(1.2);
+    transform: rotate(10deg);
+    filter: brightness(1.1);
 }
 
-/* Project Section Styling */
+/* Project styles */
 .project {
     text-align: center;
     margin-bottom: 40px;
     font-family: 'Montserrat', sans-serif;
 }
 
-/* Project Images Styling */
 .project-images {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 15px;
     flex-wrap: wrap;
-    margin-bottom: 20px;
+    margin: 18px auto 20px;
 }
 
 .project img {
     width: 250px;
+    max-width: 100%;
     height: auto;
-    transition: transform 0.3s ease, box-shadow 0.3s ease; 
-    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 8px;
 }
 
-/* Zoom Effect on Hover */
 .project img:hover {
-    transform: scale(1.1);
-    box-shadow: 0 4px 20px rgba(49, 142, 255, 0.5); 
+    transform: scale(1.025);
+    box-shadow: 0 4px 16px rgba(49, 142, 255, 0.35);
 }
 
 .project-button {
+    display: inline-block;
     background-color: #1e5bbd;
     color: white;
     font-family: 'Montserrat', sans-serif;
     font-weight: bold;
-    font-size: 18px;
-    padding: 6px 20px;
+    font-size: 16px;
+    padding: 8px 18px;
     border: none;
-    border-radius: 8px;
+    border-radius: 7px;
     cursor: pointer;
-    margin-left: 10px;
+    text-decoration: none;
     transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
 .project-button:hover {
     background-color: lightskyblue;
-    transform: scale(1.05);
+    color: #111;
+    transform: scale(1.03);
 }
 
-.project h3 {
-    font-family: 'Poppins', sans-serif;   
-    color: #1e5bbd; 
-    font-size: 24px;
+.project h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #1e5bbd;
+    font-size: 28px;
     margin-top: 20px;
 }
 
-.project h3 a{
-    color: #1e5bbd;
+.project h2 a { color: #1e5bbd; }
+
+.project-summary {
+    max-width: 800px;
+    margin: 18px auto;
+    font-size: 18px;
+    line-height: 1.75;
 }
 
-/* Footer Styling */
+.project-note {
+    color: #ccc;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.project-tech {
+    margin: 12px auto 18px;
+    color: #c8d8f3;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.project-video {
+    max-width: 560px;
+    margin: 20px auto;
+}
+
+.project-video video {
+    display: block;
+    width: 100%;
+    max-height: 340px;
+    background: #111;
+    border-radius: 8px;
+}
+
+.project-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+/* Footer and video thumbnails */
 footer {
-    background-color: #333; 
+    background-color: #333;
     padding: 20px;
     color: white;
 }
 
 footer h2 {
     font-family: 'Poppins', sans-serif;
-    color: #1e5bbd; 
+    color: #1e5bbd;
     font-weight: bold;
     margin-bottom: 20px;
 }
 
 footer a {
-    color: #1e5bbd;
+    color: lightskyblue;
     text-decoration: none;
     font-weight: bold;
-    font-size: 18px;
-    transition: color 0.3s ease; 
+    font-size: 16px;
+    transition: color 0.3s ease;
 }
 
 footer a:hover {
-    color: lightskyblue; 
-    text-decoration: underline; 
+    color: white;
+    text-decoration: underline;
 }
 
-/* Video Thumbnail Styles */
+.video-thumbnails {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
 .video-thumbnails img {
     width: 250px;
+    max-width: 100%;
     height: auto;
-    margin: 10px;
-    border-radius: 10px; 
-    transition: transform 0.3s ease-in-out; 
+    margin: 4px;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out;
 }
 
-.video-thumbnails img:hover {
-    transform: scale(1.05);
-}
+.video-thumbnails img:hover { transform: scale(1.03); }
 
-/* Contact Section Styling */
-.contact-profile {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: left;
-    width: 100%;
-}
-
-/* Center the profile picture */
-.profile-img {
-    width: 200px;
-    height: auto;
-    display: block;
-    margin: 0 auto;
-}
-
-.contact-info {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    text-align: left;
-    width: 100%; 
-    max-width: 400px;
-    margin-top: 10px;
-}
-
-.contact-info p {
-    font-size: 18px;
-    line-height: 1.6; 
-}
-
+/* Contact page */
 .contact-section {
     text-align: center;
     padding: 40px 20px;
@@ -345,26 +352,337 @@ footer a:hover {
     transition: color 0.3s ease;
 }
 
-.contact-profile a:hover {
+.contact-profile a:hover { color: #1e5bbd; }
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+    max-width: 400px;
+    margin-top: 10px;
+}
+
+.contact-info p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.profile-img {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Projects page: same simple layout, with modest spacing improvements */
+body.projects-page { text-align: center; }
+
+.projects-header {
+    padding: 76px 20px 12px;
+}
+
+.projects-header h1 {
+    margin: 0 0 8px;
+    padding-top: 0;
     color: #1e5bbd;
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+}
+
+.projects-header p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #e0e0e0;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.projects-list {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 8px 24px 40px;
+}
+
+.projects-page .project {
+    margin: 0 auto 38px;
+    padding: 0 0 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.projects-page .project:last-child { border-bottom: 0; }
+
+.projects-page .project h2 {
+    margin: 0 0 14px;
+    color: #1e5bbd;
+    font-size: 28px;
+}
+
+.projects-page .project-summary {
+    width: 82%;
+}
+
+.projects-page .project-tech {
+    letter-spacing: 0.2px;
+}
+
+.projects-page .project-images img { width: 250px; }
+
+.projects-page .project-video video {
+    width: 100%;
+}
+
+.projects-page footer {
+    background-color: #292929;
+    padding: 28px 20px 20px;
+}
+
+.projects-page footer h2 {
+    margin: 0 0 18px;
+    color: #1e5bbd;
+    font-size: 26px;
+}
+
+.projects-page .video-thumbnails {
+    max-width: 1000px;
+    margin: 0 auto 18px;
+}
+
+.projects-page .video-thumbnails a {
+    display: block;
+    width: min(220px, 44%);
+}
+
+.projects-page .video-thumbnails img {
+    display: block;
+    width: 100%;
+    margin: 0;
+}
+
+.projects-page .copyright {
+    color: #aaa;
+    font-size: 13px;
 }
 
 @media (max-width: 768px) {
-    .contact-profile {
-        width: 90%;
-        padding: 15px;
+    section p { width: 90%; }
+    .projects-list { padding-right: 16px; padding-left: 16px; }
+    .projects-page .project-summary { width: 92%; }
+    .contact-profile { width: 90%; padding: 15px; }
+    .contact-profile img { width: 120px; height: 120px; }
+    .contact-profile h3 { font-size: 24px; }
+    .contact-profile p { font-size: 16px; }
+}
+
+@media (max-width: 480px) {
+    .projects-header { padding-top: 72px; }
+    .projects-page .project h2 { font-size: 25px; }
+    .projects-page .project-images { gap: 10px; }
+    .projects-page .project-images img { width: 100%; max-width: 340px; }
+    .projects-page .project-summary { width: 100%; font-size: 16px; }
+    .projects-page footer h2 { font-size: 23px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+/* Projects page refinements: keep the original simple, vertical project layout. */
+.projects-page .projects-header {
+    padding: 76px 20px 24px;
+}
+
+.projects-page .projects-header h1 {
+    padding-top: 0;
+    margin: 12px 0;
+}
+
+.projects-page .projects-header p {
+    width: min(800px, 90%);
+    margin: 12px auto 20px;
+    line-height: 1.7;
+}
+
+.projects-page .projects-list {
+    width: min(1100px, 94%);
+    margin: 0 auto;
+}
+
+.projects-page .project-section {
+    padding: 8px 0 12px;
+}
+
+.projects-page .project-section-heading {
+    margin: 22px 0 34px;
+    font-size: 32px;
+    color: #ffffff;
+}
+
+.projects-page .project {
+    padding: 0 0 36px;
+    margin: 0 auto 36px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.projects-page .project h3 {
+    font-family: 'Poppins', sans-serif;
+    color: #1e5bbd;
+    font-size: 28px;
+    margin: 0 16px 14px;
+}
+
+.projects-page .project-summary {
+    width: min(800px, 90%);
+    margin: 18px auto;
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+.projects-page .project-tech {
+    margin: 12px auto 16px;
+    color: #c8d8f3;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.projects-page .project-highlights {
+    width: min(760px, 88%);
+    margin: 16px auto 20px;
+    padding-left: 22px;
+    text-align: left;
+    color: #dddddd;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.projects-page .project-highlights li {
+    margin-bottom: 6px;
+}
+
+.projects-page .project-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 18px auto 20px;
+    padding: 0 12px;
+}
+
+.projects-page .project-images img {
+    width: 250px;
+    max-width: min(100%, 32%);
+    max-height: 220px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.projects-page .project-images-single img {
+    width: min(620px, 90%);
+    max-width: 90%;
+    max-height: 360px;
+}
+
+.projects-page .project-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.projects-page .projects-footer {
+    padding: 28px 20px 24px;
+    background-color: #2d2d2d;
+}
+
+.projects-page .projects-footer h2 {
+    margin: 0 0 22px;
+    font-size: 28px;
+}
+
+.projects-page .video-thumbnails {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    width: min(1100px, 100%);
+    margin: 0 auto;
+}
+
+.projects-page .video-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 9px;
+    color: white;
+    text-align: left;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.projects-page .video-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: 0;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #222;
+    transition: transform 0.3s ease-in-out;
+}
+
+.projects-page .video-card:hover img {
+    transform: scale(1.025);
+}
+
+.projects-page .video-card span {
+    font-weight: 600;
+}
+
+.projects-page .projects-footer > p {
+    width: auto;
+    margin: 26px auto 8px;
+}
+
+@media (max-width: 760px) {
+    .projects-page .video-thumbnails {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .contact-profile img {
-        width: 120px;
-        height: 120px;
+    .projects-page .project-images img {
+        max-width: 46%;
+    }
+}
+
+@media (max-width: 480px) {
+    .projects-page .projects-header {
+        padding-top: 72px;
     }
 
-    .contact-profile h3 {
+    .projects-page .project-section-heading {
+        font-size: 27px;
+    }
+
+    .projects-page .project h3 {
         font-size: 24px;
     }
 
-    .contact-profile p {
-        font-size: 16px;
+    .projects-page .project-images img {
+        width: 100%;
+        max-width: 100%;
+        max-height: 260px;
+    }
+
+    .projects-page .video-thumbnails {
+        gap: 12px;
     }
 }
