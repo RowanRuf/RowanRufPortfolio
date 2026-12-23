@@ -499,12 +499,10 @@ body.projects-page { text-align: center; }
 
 .projects-page .projects-header h1 {
     padding-top: 0;
-    margin: 12px 0;
 }
 
 .projects-page .projects-header p {
-    width: min(800px, 90%);
-    margin: 12px auto 20px;
+    width: min(1200px, 90%);
     line-height: 1.7;
 }
 
@@ -658,11 +656,11 @@ body.projects-page { text-align: center; }
 
 /* Projects page: adaptive project gallery redesign */
 .projects-page .projects-header {
-    padding: 76px 20px 20px;
+    padding: 76px 20px 0px;
 }
 
 .projects-page .projects-header p {
-    max-width: 760px;
+    max-width: none;
 }
 
 .projects-page .projects-list {
