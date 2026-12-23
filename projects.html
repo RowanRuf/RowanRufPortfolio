@@ -1,163 +1,328 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Software and game development projects by Rowan Ruf.">
-    <title>Projects | Rowan Ruf</title>
-    <link rel="icon" href="images/RR.png" type="image/png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body class="projects-page">
-    <nav aria-label="Main navigation">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="projects.html" aria-current="page">PROJECTS</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Software and game development projects by Rowan Ruf." name="description"/>
+  <title>
+   Projects | Rowan Ruf
+  </title>
+  <link href="images/RR.png" rel="icon" type="image/png"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body class="projects-page">
+  <nav aria-label="Main navigation">
+   <ul>
+    <li>
+     <a href="index.html">
+      Home
+     </a>
+    </li>
+    <li>
+     <a aria-current="page" href="projects.html">
+      PROJECTS
+     </a>
+    </li>
+    <li>
+     <a href="contact.html">
+      Contact
+     </a>
+    </li>
+   </ul>
+  </nav>
+  <header class="projects-header">
+   <h1>
+    Projects
+   </h1>
+   <p>
+    Software tools and applications I've built, followed by a selection of my game development projects.
+   </p>
+  </header>
+  <main class="projects-list">
+   <section aria-labelledby="software-projects-heading" class="project-section">
+    <h2 class="project-section-heading" id="software-projects-heading">
+     Software Projects
+    </h2>
+    <article class="project">
+     <h3>
+      AutoCaption
+     </h3>
+     <div aria-label="AutoCaption project images" class="project-gallery" role="group" tabindex="0">
+      <div class="project-gallery-main">
+       <img alt="AutoCaption showing animated captions on a video" class="project-primary-image" loading="lazy" src="images/AutoCaption.png"/>
+      </div>
+     </div>
+     <p class="project-summary">
+      A Python command-line tool that uses Whisper to transcribe videos and create animated captions. Review and edit the transcript and timestamps, then export a video with customizable colors, shadows, and glow effects.
+     </p>
+     <p class="project-tech">
+      Python &middot; Whisper &middot; MoviePy
+     </p>
+    </article>
+    <article class="project">
+     <h3>
+      Mass Email Creator
+     </h3>
+     <div aria-label="Mass Email Creator project images" class="project-gallery" role="group" tabindex="0">
+      <div class="project-gallery-main">
+       <img alt="Mass Email Creator screenshot 1" class="project-primary-image" loading="lazy" src="images/MassEmailCreator2.png"/>
+      </div>
+      <div aria-label="Additional project screenshots" class="project-image-popup">
+       <img alt="Mass Email Creator screenshot 2" class="project-extra-image" loading="lazy" src="images/MassEmailCreator1.png"/>
+       <img alt="Mass Email Creator screenshot 3" class="project-extra-image" loading="lazy" src="images/MassEmailCreator3.png"/>
+      </div>
+     </div>
+     <p class="project-summary">
+      A web app for preparing personalized emails from Excel contact lists. Create reusable templates, add images, format messages, and preview each recipient's email before copying it into your email client.
+     </p>
+     <p class="project-tech">
+      React &middot; JavaScript &middot; CSS &middot; XLSX
+     </p>
+     <div class="project-links">
+      <a class="project-button" href="https://github.com/RowanRuf/MassEmailCreator" rel="noopener noreferrer" target="_blank">
+       View Source
+      </a>
+      <a class="project-button" href="https://rowanruf.github.io/MassEmailCreator/" rel="noopener noreferrer" target="_blank">
+       Try It Out
+      </a>
+     </div>
+    </article>
+    <article class="project">
+     <h3>
+      PreCAT
+     </h3>
+     <div aria-label="PreCAT project images" class="project-gallery" role="group" tabindex="0">
+      <div class="project-gallery-main">
+       <img alt="PreCAT screenshot 1" class="project-primary-image" loading="lazy" src="images/MCAT1.PNG"/>
+      </div>
+      <div aria-label="Additional project screenshots" class="project-image-popup">
+       <img alt="PreCAT screenshot 2" class="project-extra-image" loading="lazy" src="images/MCAT2.PNG"/>
+       <img alt="PreCAT screenshot 3" class="project-extra-image" loading="lazy" src="images/MCAT3.PNG"/>
+      </div>
+     </div>
+     <p class="project-summary">
+      A mobile study app for MCAT preparation. It uses the OpenAI API to generate practice questions and explanations, track difficult topics, and help users focus on areas that need more practice.
+     </p>
+     <p class="project-tech">
+      React Native &middot; JavaScript &middot; OpenAI API
+     </p>
+     <div class="project-links">
+      <a class="project-button" href="https://github.com/RowanRuf/MCAT_Study_Tool" rel="noopener noreferrer" target="_blank">
+       View Source
+      </a>
+     </div>
+    </article>
+   </section>
+   <section aria-labelledby="game-projects-heading" class="project-section game-development-section">
+    <h2 class="project-section-heading" id="game-projects-heading">
+     Game Development
+    </h2>
+    <article class="project">
+     <h3>
+      Brimfle
+     </h3>
+     <div aria-label="Brimfle project images" class="project-gallery" role="group" tabindex="0">
+      <div class="project-gallery-main">
+       <img alt="Brimfle main screen showing a container puzzle" class="project-primary-image" loading="lazy" src="images/Brimfle1.png"/>
+      </div>
+      <div aria-label="Additional project screenshots" class="project-image-popup">
+       <img alt="Brimfle gameplay screenshot 2" class="project-extra-image" loading="lazy" src="images/Brimfle2.png"/>
+       <img alt="Brimfle gameplay screenshot 3" class="project-extra-image" loading="lazy" src="images/Brimfle3.png"/>
+      </div>
+     </div>
+     <p class="project-summary">
+      A daily estimation game where players have six guesses to figure out how many items fill an unusual container to the brim. Three new puzzles every day, the same for everyone.
+     </p>
+     <p class="project-tech">
+        JavaScript &middot; Three.js &middot; Cloudflare Workers &middot; D1 &middot; SQL &middot; Vite &middot; Git
+     </p>
+     <div class="project-links">
+      <a class="project-button" href="https://brimfle.pages.dev/" rel="noopener noreferrer" target="_blank">
+       Try It Out
+      </a>
+     </div>
+    </article>
+    <article class="project">
+     <h3>
+      Bot Bash
+     </h3>
+     <div aria-label="Bot Bash project images" class="project-gallery" role="group" tabindex="0">
+      <div class="project-gallery-main">
+       <img alt="Bot Bash main capsule" class="project-primary-image" loading="lazy" src="images/BotBash.png"/>
+      </div>
+     </div>
+     <p class="project-summary">
+      A BattleBots-inspired roguelite built in Unity. Build and customize a robot, take it into physics-driven arena battles, and improve your design between rounds.
+     </p>
+     <p class="project-tech">
+      Unity &middot; C# &middot; Physics-Based Combat
+     </p>
+    </article>
+    <article class="project">
+     <h3>
+      A Ragdoll Rage Game
+     </h3>
+     <div aria-label="A Ragdoll Rage Game project images" class="project-gallery" role="group" tabindex="0">
+      <div class="project-gallery-main">
+       <img alt="A Ragdoll Rage Game screenshot 1" class="project-primary-image" loading="lazy" src="images/RagdollRage1.jpg"/>
+      </div>
+      <div aria-label="Additional project screenshots" class="project-image-popup">
+       <img alt="A Ragdoll Rage Game screenshot 2" class="project-extra-image" loading="lazy" src="images/RagdollRage2.jpg"/>
+       <img alt="A Ragdoll Rage Game screenshot 3" class="project-extra-image" loading="lazy" src="images/RagdollRage3.jpg"/>
+      </div>
+     </div>
+     <p class="project-summary">
+      Solo-developed in Unity over nearly a year and released on Steam on March 16, 2026, following a public demo and participation in Steam Next Fest. The game is a challenging physics-based climbing platformer built around precise ragdoll movement, momentum, and replayable runs.
+     </p>
+     <p class="project-tech">
+      Unity &middot; C# &middot; Physics &middot; Steamworks &middot; Steam Workshop
+     </p>
+     <div class="project-links">
+      <a class="project-button" href="https://store.steampowered.com/app/3962540/A_Ragdoll_Rage_Game/" rel="noopener noreferrer" target="_blank">
+       View on Steam
+      </a>
+     </div>
+    </article>
+    <article class="project">
+     <h3>
+      Think Fast
+     </h3>
+     <div aria-label="Think Fast project images" class="project-gallery" role="group" tabindex="0">
+      <div class="project-gallery-main">
+       <img alt="Think Fast VR game screenshot 1" class="project-primary-image" loading="lazy" src="images/VRGame2.PNG"/>
+      </div>
+      <div aria-label="Additional project screenshots" class="project-image-popup">
+       <img alt="Think Fast VR game screenshot 2" class="project-extra-image" loading="lazy" src="images/VRGame1.PNG"/>
+       <img alt="Think Fast VR game screenshot 3" class="project-extra-image" loading="lazy" src="images/VRGame.PNG"/>
+      </div>
+     </div>
+     <p class="project-summary">
+      A virtual reality game made in Unity, featuring an interactive bow-and-arrow system and head and hand tracking.
+     </p>
+     <p class="project-tech">
+      Unity &middot; C# &middot; VR
+     </p>
+     <div class="project-links">
+      <a class="project-button" href="https://github.com/RowanRuf/Think_Fast" rel="noopener noreferrer" target="_blank">
+       View Source
+      </a>
+     </div>
+    </article>
+    <article class="project">
+     <h3>
+      Spoons With Stakes
+     </h3>
+     <div aria-label="Spoons With Stakes project images" class="project-gallery" role="group" tabindex="0">
+      <div class="project-gallery-main">
+       <img alt="Spoons With Stakes screenshot 1" class="project-primary-image" loading="lazy" src="images/Spoons1.png"/>
+      </div>
+      <div aria-label="Additional project screenshots" class="project-image-popup">
+       <img alt="Spoons With Stakes screenshot 2" class="project-extra-image" loading="lazy" src="images/Spoons2.png"/>
+      </div>
+     </div>
+     <p class="project-summary">
+      A 3D multiplayer game made in Unity based on the classic card game Spoons.
+     </p>
+     <p class="project-tech">
+      Unity &middot; C# &middot; Multiplayer
+     </p>
+     <div class="project-links">
+      <a class="project-button" href="https://studioz-yt.itch.io/spoons-with-stakes" rel="noopener noreferrer" target="_blank">
+       Play the Game
+      </a>
+     </div>
+    </article>
+    <article class="project">
+     <h3>
+      Fruity Combo
+     </h3>
+     <div aria-label="Fruity Combo project images" class="project-gallery" role="group" tabindex="0">
+      <div class="project-gallery-main">
+       <img alt="Fruity Combo screenshot 1" class="project-primary-image" loading="lazy" src="images/FruityCombo1.png"/>
+      </div>
+      <div aria-label="Additional project screenshots" class="project-image-popup">
+       <img alt="Fruity Combo screenshot 2" class="project-extra-image" loading="lazy" src="images/FruityCombo2.png"/>
+       <img alt="Fruity Combo screenshot 3" class="project-extra-image" loading="lazy" src="images/FruityCombo3.png"/>
+      </div>
+     </div>
+     <p class="project-summary">
+      A 2D fruit-merging game created in 48 hours for Game Jam Gamma, where it won first place.
+     </p>
+     <p class="project-tech">
+      Unity &middot; C# &middot; Game Jam
+     </p>
+     <div class="project-links">
+      <a class="project-button" href="https://studioz-yt.itch.io/fruity-combo" rel="noopener noreferrer" target="_blank">
+       Play the Game
+      </a>
+     </div>
+    </article>
+   </section>
+  </main>
+  <footer class="projects-footer">
+   <h2>
+    More Game Development Videos
+   </h2>
+   <div class="video-thumbnails">
+    <a class="video-card" href="https://www.youtube.com/watch?v=cURA9bWrzXg" rel="noopener noreferrer" target="_blank">
+     <img alt="Thumbnail for YouTube video" loading="lazy" src="https://img.youtube.com/vi/cURA9bWrzXg/hqdefault.jpg"/>
+     <span>
+      I Made Snake, But It's A 3D Platformer
+     </span>
+    </a>
+    <a class="video-card" href="https://www.youtube.com/watch?v=mff52pgbaxs" rel="noopener noreferrer" target="_blank">
+     <img alt="Thumbnail for YouTube video" loading="lazy" src="https://img.youtube.com/vi/mff52pgbaxs/hqdefault.jpg"/>
+     <span>
+      I Made Portal 3 Because Valve FAILED To!
+     </span>
+    </a>
+    <a class="video-card" href="https://www.youtube.com/watch?v=ZLxXAUiZ_TA&amp;pp=0gcJCSwMAYcqIYzv" rel="noopener noreferrer" target="_blank">
+     <img alt="Thumbnail for YouTube video" loading="lazy" src="https://img.youtube.com/vi/ZLxXAUiZ_TA/hqdefault.jpg"/>
+     <span>
+      Mastering FOOT PLACEMENT: Inverse Kinematics Made Easy
+     </span>
+    </a>
+    <a class="video-card" href="https://www.youtube.com/watch?v=lsAlj1BcZG4" rel="noopener noreferrer" target="_blank">
+     <img alt="Thumbnail for YouTube video" loading="lazy" src="https://img.youtube.com/vi/lsAlj1BcZG4/hqdefault.jpg"/>
+     <span>
+      Making Uncharted 4 Climbing System as a Solo Developer!
+     </span>
+    </a>
+   </div>
+   <p>
+    <a href="https://www.youtube.com/@StudiozYT" rel="noopener noreferrer" target="_blank">
+     Visit my YouTube channel
+    </a>
+   </p>
+  </footer>
+  <script>
+    document.querySelectorAll('.project-gallery').forEach(function (gallery) {
+    const mainImg = gallery.querySelector('.project-primary-image');
+    const popup = gallery.querySelector('.project-image-popup');
+    if (!mainImg || !popup) return;
 
-    <header class="projects-header">
-        <h1>Projects</h1>
-        <p>Software tools and applications I've built, followed by a selection of my game development projects.</p>
-    </header>
+    popup.addEventListener('click', function (e) {
+        const clicked = e.target.closest('img');
+        if (!clicked) return;
 
-    <main class="projects-list">
-        <section class="project-section" aria-labelledby="software-projects-heading">
-            <h2 class="project-section-heading" id="software-projects-heading">Software Projects</h2>
+        // Swap the main image and the clicked popup image
+        const tempSrc = mainImg.src;
+        const tempAlt = mainImg.alt;
 
-            <article class="project">
-                <h3>AutoCaption</h3>
-                <div class="project-images project-images-single">
-                    <img src="images/AutoCaption.png" alt="AutoCaption showing animated captions on a video" loading="lazy">
-                </div>
-                <p class="project-summary">A Python command-line tool that uses Whisper to transcribe videos and create animated captions. Review and edit the transcript and timestamps, then export a video with customizable colors, shadows, and glow effects.</p>
-                <p class="project-tech">Python · Whisper · MoviePy</p>
-            </article>
+        mainImg.src = clicked.src;
+        mainImg.alt = clicked.alt;
 
-            <article class="project">
-                <h3>Mass Email Creator</h3>
-                <div class="project-images">
-                    <img src="images/MassEmailCreator1.png" alt="Mass Email Creator screenshot 1" loading="lazy">
-                    <img src="images/MassEmailCreator2.png" alt="Mass Email Creator screenshot 2" loading="lazy">
-                    <img src="images/MassEmailCreator3.png" alt="Mass Email Creator screenshot 3" loading="lazy">
-                </div>
-                <p class="project-summary">A web app for preparing personalized emails from Excel contact lists. Create reusable templates, add images, format messages, and preview each recipient's email before copying it into your email client.</p>
-                <p class="project-tech">React · JavaScript · CSS · XLSX</p>
-                <div class="project-links">
-                    <a class="project-button" href="https://github.com/RowanRuf/MassEmailCreator" target="_blank" rel="noopener noreferrer">View Source</a>
-                    <a class="project-button" href="https://rowanruf.github.io/MassEmailCreator/" target="_blank" rel="noopener noreferrer">Try It Out</a>
-                </div>
-            </article>
+        clicked.src = tempSrc;
+        clicked.alt = tempAlt;
 
-            <article class="project">
-                <h3>PreCAT</h3>
-                <div class="project-images">
-                    <img src="images/MCAT1.PNG" alt="PreCAT screenshot 1" loading="lazy">
-                    <img src="images/MCAT2.PNG" alt="PreCAT screenshot 2" loading="lazy">
-                    <img src="images/MCAT3.PNG" alt="PreCAT screenshot 3" loading="lazy">
-                </div>
-                <p class="project-summary">A mobile study app for MCAT preparation. It uses the OpenAI API to generate practice questions and explanations, track difficult topics, and help users focus on areas that need more practice.</p>
-                <p class="project-tech">React Native · JavaScript · OpenAI API</p>
-                <div class="project-links">
-                    <a class="project-button" href="https://github.com/RowanRuf/MCAT_Study_Tool" target="_blank" rel="noopener noreferrer">View Source</a>
-                </div>
-            </article>
-        </section>
-
-        <section class="project-section game-development-section" aria-labelledby="game-projects-heading">
-            <h2 class="project-section-heading" id="game-projects-heading">Game Development</h2>
-
-            <article class="project">
-                <h3>Bot Bash</h3>
-                <div class="project-images">
-                    <img src="images/BotBash.png" alt="Bot Bash main capsule" loading="lazy">
-                </div>
-                <p class="project-summary">A BattleBots-inspired roguelite built in Unity. Build and customize a robot, take it into physics-driven arena battles, and improve your design between rounds.</p>
-                <p class="project-tech">Unity · C# · Physics-Based Combat</p>
-            </article>
-
-            <article class="project">
-                <h3>A Ragdoll Rage Game</h3>
-                <div class="project-images">
-                    <img src="images/RagdollRage1.jpg" alt="A Ragdoll Rage Game screenshot 1" loading="lazy">
-                    <img src="images/RagdollRage2.jpg" alt="A Ragdoll Rage Game screenshot 2" loading="lazy">
-                    <img src="images/RagdollRage3.jpg" alt="A Ragdoll Rage Game screenshot 3" loading="lazy">
-                </div>
-                <p class="project-summary">Solo-developed in Unity over nearly a year and released on Steam on March 16, 2026, following a public demo and participation in Steam Next Fest. The game is a challenging physics-based climbing platformer built around precise ragdoll movement, momentum, and replayable runs.</p>
-                <p class="project-tech">Unity · C# · Physics · Steamworks · Steam Workshop</p>
-                <div class="project-links">
-                    <a class="project-button" href="https://store.steampowered.com/app/3962540/A_Ragdoll_Rage_Game/" target="_blank" rel="noopener noreferrer">View on Steam</a>
-                </div>
-            </article>
-
-            <article class="project">
-                <h3>Think Fast</h3>
-                <div class="project-images">
-                    <img src="images/VRGame2.PNG" alt="Think Fast VR game screenshot 1" loading="lazy">
-                    <img src="images/VRGame1.PNG" alt="Think Fast VR game screenshot 2" loading="lazy">
-                    <img src="images/VRGame.PNG" alt="Think Fast VR game screenshot 3" loading="lazy">
-                </div>
-                <p class="project-summary">A virtual reality game made in Unity, featuring an interactive bow-and-arrow system and head and hand tracking.</p>
-                <p class="project-tech">Unity · C# · VR</p>
-                <div class="project-links">
-                    <a class="project-button" href="https://github.com/RowanRuf/Think_Fast" target="_blank" rel="noopener noreferrer">View Source</a>
-                </div>
-            </article>
-
-            <article class="project">
-                <h3>Spoons With Stakes</h3>
-                <div class="project-images">
-                    <img src="images/Spoons1.png" alt="Spoons With Stakes screenshot 1" loading="lazy">
-                    <img src="images/Spoons2.png" alt="Spoons With Stakes screenshot 2" loading="lazy">
-                </div>
-                <p class="project-summary">A 3D multiplayer game made in Unity based on the classic card game Spoons.</p>
-                <p class="project-tech">Unity · C# · Multiplayer</p>
-                <div class="project-links">
-                    <a class="project-button" href="https://studioz-yt.itch.io/spoons-with-stakes" target="_blank" rel="noopener noreferrer">Play the Game</a>
-                </div>
-            </article>
-
-            <article class="project">
-                <h3>Fruity Combo</h3>
-                <div class="project-images">
-                    <img src="images/FruityCombo1.png" alt="Fruity Combo screenshot 1" loading="lazy">
-                    <img src="images/FruityCombo2.png" alt="Fruity Combo screenshot 2" loading="lazy">
-                    <img src="images/FruityCombo3.png" alt="Fruity Combo screenshot 3" loading="lazy">
-                </div>
-                <p class="project-summary">A 2D fruit-merging game created in 48 hours for Game Jam Gamma, where it won first place.</p>
-                <p class="project-tech">Unity · C# · Game Jam</p>
-                <div class="project-links">
-                    <a class="project-button" href="https://studioz-yt.itch.io/fruity-combo" target="_blank" rel="noopener noreferrer">Play the Game</a>
-                </div>
-            </article>
-        </section>
-    </main>
-
-    <footer class="projects-footer">
-        <h2>More Game Development Videos</h2>
-        <div class="video-thumbnails">
-            <a class="video-card" href="https://www.youtube.com/watch?v=cURA9bWrzXg" target="_blank" rel="noopener noreferrer">
-                <img src="https://img.youtube.com/vi/cURA9bWrzXg/hqdefault.jpg" alt="Thumbnail for YouTube video" loading="lazy">
-                <span>I Made Snake, But It's A 3D Platformer</span>
-            </a>
-            <a class="video-card" href="https://www.youtube.com/watch?v=mff52pgbaxs" target="_blank" rel="noopener noreferrer">
-                <img src="https://img.youtube.com/vi/mff52pgbaxs/hqdefault.jpg" alt="Thumbnail for YouTube video" loading="lazy">
-                <span>I Made Portal 3 Because Valve FAILED To!</span>
-            </a>
-            <a class="video-card" href="https://www.youtube.com/watch?v=ZLxXAUiZ_TA&pp=0gcJCSwMAYcqIYzv" target="_blank" rel="noopener noreferrer">
-                <img src="https://img.youtube.com/vi/ZLxXAUiZ_TA/hqdefault.jpg" alt="Thumbnail for YouTube video" loading="lazy">
-                <span>Mastering FOOT PLACEMENT: Inverse Kinematics Made Easy</span>
-            </a>
-            <a class="video-card" href="https://www.youtube.com/watch?v=lsAlj1BcZG4" target="_blank" rel="noopener noreferrer">
-                <img src="https://img.youtube.com/vi/lsAlj1BcZG4/hqdefault.jpg" alt="Thumbnail for YouTube video" loading="lazy">
-                <span>Making Uncharted 4 Climbing System as a Solo Developer!</span>
-            </a>
-        </div>
-        <p><a href="https://www.youtube.com/@StudiozYT" target="_blank" rel="noopener noreferrer">Visit my YouTube channel</a></p>
-    </footer>
-</body>
+        // Keep the popup open after the swap
+        e.stopPropagation();
+    });
+    });
+    </script>
+ </body>
 </html>

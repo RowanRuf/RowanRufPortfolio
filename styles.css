@@ -654,3 +654,228 @@ body.projects-page { text-align: center; }
         grid-template-columns: 1fr;
     }
 }
+
+
+/* Projects page: adaptive project gallery redesign */
+.projects-page .projects-header {
+    padding: 76px 20px 20px;
+}
+
+.projects-page .projects-header p {
+    max-width: 760px;
+}
+
+.projects-page .projects-list {
+    width: min(1440px, 96%);
+    max-width: none;
+    padding: 8px 24px 48px;
+}
+
+.projects-page .project-section {
+    padding: 4px 0 28px;
+}
+
+.projects-page .project-section-heading {
+    margin: 22px 0 28px;
+    text-align: left;
+    font-size: clamp(25px, 3vw, 32px);
+}
+
+/* CSS columns create a masonry-like layout: each card keeps its own height. */
+.projects-page .project-section:not(.game-development-section) .project,
+.projects-page .game-development-section .project {
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    margin: 0 0 22px;
+    padding: 18px 18px 20px;
+    text-align: left;
+    background: #3d3d3d;
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 12px;
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    position: relative;
+    transition: border-color .2s ease, transform .2s ease;
+}
+
+.projects-page .project-section {
+    column-count: 3;
+    column-gap: 20px;
+}
+
+.projects-page .project-section-heading {
+    column-span: all;
+}
+
+.projects-page .project:hover,
+.projects-page .project:focus-within {
+    border-color: rgba(135, 206, 250, .55);
+    z-index: 20;
+}
+
+.projects-page .project h3 {
+    margin: 0 0 12px;
+    font-size: 23px;
+    line-height: 1.25;
+}
+
+.projects-page .project-summary {
+    width: 100%;
+    max-width: none;
+    margin: 14px 0 10px;
+    font-size: 15px;
+    line-height: 1.65;
+    text-align: left;
+}
+
+.projects-page .project-tech {
+    margin: 10px 0 0;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.projects-page .project-highlights {
+    width: 100%;
+}
+
+.projects-page .project-gallery {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: block;
+    outline: none;
+}
+
+.projects-page .project-gallery-main {
+    width: 100%;
+    min-height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    border-radius: 8px;
+    background: #303030;
+}
+
+.projects-page .project-gallery-main img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    max-width: 100%;
+    max-height: 210px;
+    object-fit: contain;
+    margin: 0;
+    border-radius: 5px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.projects-page .project-gallery-main img:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* The extra screenshots float over the cards below, without changing grid flow. */
+.projects-page .project-image-popup {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 100%;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 10px;
+    background: #242424;
+    border: 1px solid rgba(135, 206, 250, .65);
+    border-radius: 10px;
+    box-shadow: 0 12px 28px rgba(0,0,0,.5);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-5px);
+    transition: opacity .16s ease, transform .16s ease, visibility .16s;
+}
+
+.projects-page .project-gallery:hover .project-image-popup,
+.projects-page .project-gallery:focus .project-image-popup,
+.projects-page .project-gallery:focus-within .project-image-popup {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.projects-page .project-image-popup img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0;
+    border-radius: 6px;
+    background: #303030;
+}
+
+.projects-page .project-links {
+    justify-content: flex-start;
+    margin-top: 14px;
+}
+
+.projects-page .project-button {
+    font-size: 13px;
+    padding: 7px 12px;
+}
+
+.projects-page .game-development-section {
+    padding-top: 8px;
+}
+
+@media (max-width: 1050px) {
+    .projects-page .project-section {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 650px) {
+    .projects-page .projects-list {
+        width: 100%;
+        padding: 4px 14px 36px;
+    }
+
+    .projects-page .project-section {
+        column-count: 1;
+    }
+
+    .projects-page .project-section-heading {
+        text-align: center;
+        margin-bottom: 22px;
+    }
+
+    .projects-page .project {
+        padding: 15px;
+    }
+
+    .projects-page .project-gallery-main img {
+        height: 230px;
+        max-height: 230px;
+    }
+
+    .projects-page .project-image-popup img {
+        height: 130px;
+    }
+
+    .projects-page .project-summary {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .projects-page .project,
+    .projects-page .project-image-popup,
+    .projects-page .project-gallery-main img {
+        transition: none !important;
+    }
+}
